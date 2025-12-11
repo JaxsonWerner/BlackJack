@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State private var chipsTotal = 1000
+    @State private var chipsTotal = 100
     @State private var chipsBet = 0.0
     @State private var dealerCards = Array(repeating: "", count: 2)
     @State private var playerCards = Array(repeating: "", count: 2)
