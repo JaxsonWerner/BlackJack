@@ -350,7 +350,7 @@ struct PlayerView: View {
                     Image(card)
                         .resizable()
                         .scaledToFit()
-                        .frame(width: 100, height: 105)
+                        .frame(width: 100, height: 100)
                 } //chatgpt helped me with this
                 
             }
